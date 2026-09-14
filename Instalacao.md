@@ -19,7 +19,7 @@ iniciais.
 ### Instalar
 
 ```bash
-npm install -g https://github.com/raylison100/agent-hub/releases/latest/download/agent-hub.tgz
+npm install -g https://github.com/raylison100/agent-hub/releases/download/v0.2.0/agent-hub-0.2.0.tgz
 agent-hub instalar
 ```
 
